@@ -1,0 +1,24 @@
+[package]
+name = "runnables"
+version = "0.1.0"
+description = "What a folder can run: apps, tests, watchers, simulators, databases and deploys, found from its files. A library, a CLI, and an MCP server for coding agents."
+authors = ["Pavel Sich"]
+edition = "2024"
+license = "MIT"
+rust-version = "1.95"
+homepage = "https://rustedit.dev"
+repository = "https://github.com/sichy/runnables"
+documentation = "https://docs.rs/runnables"
+readme = "README.md"
+keywords = ["run", "tasks", "mcp", "agents", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+include = ["src/**", "README.md", "LICENSE", "Cargo.toml"]
+
+[[bin]]
+name = "runnables"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
